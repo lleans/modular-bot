@@ -321,7 +321,7 @@ wheels = [
 
 [[package]]
 name = "easy-pil"
-version = "0.7.1"
+version = "0.8.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "aiohttp" },
@@ -330,9 +330,9 @@ dependencies = [
     { name = "requests" },
     { name = "typing-extensions" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/79/2a/78433863c93557e76bdf18f1e975f55c90f89f38aa5f933af76627fe8e7b/easy_pil-0.7.1.tar.gz", hash = "sha256:801c14c1d836bb1553a39a4805b4c3ec5aabbadf6da6e2565bd8e13ec4578ed9", size = 4403074, upload-time = "2026-07-06T07:47:48.961Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/c6/f3/c3f330730f1c54cb34c1d28665122d3eb8387f12050d6a9f2768abcab47a/easy_pil-0.8.0.tar.gz", hash = "sha256:d9685c0f505671f93f0b3dbef15062fca12f143486d339615baef79faf77140b", size = 4405996, upload-time = "2026-12-03T17:01:11.889Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/46/cd/c37b3f30a1c2a6ebf2ed1be061d7729c090ca32fb8dfbd83cf187e6f0785/easy_pil-0.7.1-py3-none-any.whl", hash = "sha256:540e60e1c6b231f29d1bda29b06cab0a1b5e6d9dfaa183519b37111be4b3ed78", size = 918217, upload-time = "2026-07-06T07:47:47.322Z" },
+    { url = "https://files.pythonhosted.org/packages/43/b5/af898506de5a3ed528eb442de866feb4e3e7128544391054d42babc3d0ee/easy_pil-0.8.0-py3-none-any.whl", hash = "sha256:2c936837eecee3d8f3bc7e280da59a3f2924375a9266a538ad24c1d168b1c9fd", size = 918556, upload-time = "2026-12-03T17:01:10.242Z" },
 ]
 
 [[package]]
