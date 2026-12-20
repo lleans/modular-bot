@@ -321,18 +321,29 @@ wheels = [
 
 [[package]]
 name = "easy-pil"
-version = "0.8.0"
+version = "0.9.1"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "aiohttp" },
+    { name = "emoji" },
+    { name = "graphemeu" },
     { name = "numpy" },
     { name = "pillow" },
     { name = "requests" },
     { name = "typing-extensions" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/c6/f3/c3f330730f1c54cb34c1d28665122d3eb8387f12050d6a9f2768abcab47a/easy_pil-0.8.0.tar.gz", hash = "sha256:d9685c0f505671f93f0b3dbef15062fca12f143486d339615baef79faf77140b", size = 4405996, upload-time = "2026-12-03T17:01:11.889Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/12/35/b3f9ee1d4dbd6968f4907fb047310e35253bc08c80a316fc31ed9af1c6fa/easy_pil-0.9.1.tar.gz", hash = "sha256:1131d8c137daf9e5a65c1c32c8358fd52c9ee89d40deb0652d7b186e525eddee", size = 4241994, upload-time = "2026-12-15T16:00:34.204Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/43/b5/af898506de5a3ed528eb442de866feb4e3e7128544391054d42babc3d0ee/easy_pil-0.8.0-py3-none-any.whl", hash = "sha256:2c936837eecee3d8f3bc7e280da59a3f2924375a9266a538ad24c1d168b1c9fd", size = 918556, upload-time = "2026-12-03T17:01:10.242Z" },
+    { url = "https://files.pythonhosted.org/packages/9a/fa/3d02be1f7423c344f24af9e31f5c62a87707e0306d8be8df4d0822061e3f/easy_pil-0.9.1-py3-none-any.whl", hash = "sha256:fe6465711906ffc9b9ba8f34e7a2b24bb71faf8318cc52ed7f0b2d5d885e4122", size = 931297, upload-time = "2026-12-15T16:00:32.13Z" },
+]
+
+[[package]]
+name = "emoji"
+version = "2.16.0"
+source = { registry = "https://pypi.org/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/34/01/a25a9c13e2f8945d06b219e08e88a5dd8a504ad1a79f872f25d6814f498c/emoji-2.16.0.tar.gz", hash = "sha256:ff9e9b1c48389ef78ed1787e7693c555e84e6bb9bac16be1fd65e1616dbf80c8", size = 617905, upload-time = "2026-09-16T19:47:57.051Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/fd/8a/75e3177f374877b19dd3112820b071836ad1100f9f58424630b4783519bc/emoji-2.16.0-py3-none-any.whl", hash = "sha256:c4230d80640def9071599ff56b1b5950fe13a2a94c0da98c5deab12431b24330", size = 610912, upload-time = "2026-09-16T19:47:55.507Z" },
 ]
 
 [[package]]
@@ -381,6 +392,15 @@ wheels = [
     { url = "https://files.pythonhosted.org/packages/ab/42/0595b3dbffc2e82d7fe658c12d5a5bafcd7516c6bf2d1d1feb5387caa9c1/frozenlist-1.5.0-cp313-cp313-win32.whl", hash = "sha256:31a9ac2b38ab9b5a8933b693db4939764ad3f299fcaa931a3e605bc3460e693c", size = 44914, upload-time = "2024-10-23T09:47:40.145Z" },
     { url = "https://files.pythonhosted.org/packages/17/c4/b7db1206a3fea44bf3b838ca61deb6f74424a8a5db1dd53ecb21da669be6/frozenlist-1.5.0-cp313-cp313-win_amd64.whl", hash = "sha256:11aabdd62b8b9c4b84081a3c246506d1cddd2dd93ff0ad53ede5defec7886b28", size = 51167, upload-time = "2024-10-23T09:47:41.812Z" },
     { url = "https://files.pythonhosted.org/packages/c6/c8/a5be5b7550c10858fcf9b0ea054baccab474da77d37f1e828ce043a3a5d4/frozenlist-1.5.0-py3-none-any.whl", hash = "sha256:d994863bba198a4a518b467bb971c56e1db3f180a25c6cf7bb1949c267f748c3", size = 11901, upload-time = "2024-10-23T09:48:28.851Z" },
+]
+
+[[package]]
+name = "graphemeu"
+version = "0.11.0"
+source = { registry = "https://pypi.org/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/63/f6/6a1f04e839f9200402bdae9dc9c47ffc481082d530599e034d74452a1603/graphemeu-0.11.0.tar.gz", hash = "sha256:d03e0f625dcf8c6ff81e52d85bacad3f1ecf66c54df27a2dbd0544a0d02903d4", size = 373543, upload-time = "2026-09-22T06:45:59.535Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/61/ec/69a36a4a669e968088448f69f10b2333e3218d0ebec043a6064b6af5f3e8/graphemeu-0.11.0-py3-none-any.whl", hash = "sha256:fd52b7e88ccc8d7523466be6694486eb14ae91b1cef4bb5aae37339543d09237", size = 23175, upload-time = "2026-09-22T06:45:58.324Z" },
 ]
 
 [[package]]
